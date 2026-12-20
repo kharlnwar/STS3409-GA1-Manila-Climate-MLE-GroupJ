@@ -1,0 +1,13 @@
+Package: ManilaClimateAnalytics
+Type: Project
+Title: Manila Climate Analytics with Seasonal Maximum Likelihood Inference
+Version: 1.4.0
+Description: A local Shiny application using bundled NASA Giovanni GLDAS
+    climate data. Provides marginal distribution fitting, profile likelihood,
+    complete season-year bootstrap intervals, and interactive diagnostics.
+Depends: R (>= 4.0.0)
+Imports:
+    shiny (>= 1.5.0),
+    plotly,
+    htmlwidgets
+Encoding: UTF-8
